@@ -1,5 +1,5 @@
 {
-  "client_id": "https://TU_USUARIO.github.io/tuxedo-mcp/oauth/openclaw-client.json",
+  "client_id": "https://gerontivero.github.io/tuxedo-mcp/oauth/openclaw-client.json",
   "client_name": "Tuxedo OpenClaw",
   "redirect_uris": [
     "http://127.0.0.1:8989/oauth/callback"
